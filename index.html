@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bhekumuzi Sodinga – AWS Cloud & Data Professional. Portfolio showcasing cloud engineering, data analytics, and AWS projects." />
+  <meta name="author" content="Bhekumuzi Sodinga" />
+  <title>Bhekumuzi Sodinga | AWS Cloud & Data Professional</title>
+
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Phosphor Icons (lightweight, modern icon set) -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Home">BS<span class="nav__logo-dot">.</span></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <!-- Animated grid background -->
+      <div class="hero__grid" aria-hidden="true"></div>
+      <!-- Floating cloud accent orbs -->
+      <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+
+      <div class="hero__inner container">
+        <div class="hero__text" data-animate="fade-up">
+          <!-- Status badge -->
+          <div class="hero__badge">
+            <span class="hero__badge-dot"></span>
+            Available for opportunities
+          </div>
+
+          <h1 class="hero__name">
+            Bhekumuzi<br />
+            <span class="hero__name-accent">Sodinga</span>
+          </h1>
+
+          <p class="hero__title">
+            <span class="hero__title-line">AWS Cloud &amp; Data Professional</span>
+          </p>
+
+          <p class="hero__summary">
+            Cloud Engineer and Data Analyst/Engineer specialising in AWS infrastructure, 
+            serverless architectures, and data pipeline development. 
+            Passionate about building scalable, secure, and cost-efficient solutions 
+            that drive real business value.
+          </p>
+
+          <div class="hero__actions">
+            <!-- Points to a CV PDF you place in the images folder -->
+            <a href="images/Bhekumuzi_Sodinga_CV.pdf" download class="btn btn--primary">
+              <i class="ph ph-download-simple" aria-hidden="true"></i>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn--outline">
+              <i class="ph ph-paper-plane-tilt" aria-hidden="true"></i>
+              Get in Touch
+            </a>
+          </div>
+
+          <!-- Stat strip -->
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-num">5+</span>
+              <span class="hero__stat-label">AWS Services</span>
+            </div>
+            <div class="hero__stat-divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <span class="hero__stat-num">2+</span>
+              <span class="hero__stat-label">Years Experience</span>
+            </div>
+            <div class="hero__stat-divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <span class="hero__stat-num">4+</span>
+              <span class="hero__stat-label">Projects Built</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile photo column -->
+        <div class="hero__photo-wrap" data-animate="fade-left">
+          <div class="hero__photo-frame">
+            <img
+              src="images/profile.jpeg"
+              alt="Bhekumuzi Sodinga – AWS Cloud and Data Professional"
+              class="hero__photo"
+              loading="eager"
+            />
+            <!-- Floating tech badges around photo -->
+            <div class="hero__badge-float hero__badge-float--aws" aria-hidden="true">
+              <i class="ph ph-cloud"></i> AWS
+            </div>
+            <div class="hero__badge-float hero__badge-float--python" aria-hidden="true">
+              <i class="ph ph-code"></i> Python
+            </div>
+            <div class="hero__badge-float hero__badge-float--data" aria-hidden="true">
+              <i class="ph ph-chart-bar"></i> Data
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#about" class="hero__scroll" aria-label="Scroll to About section">
+        <span class="hero__scroll-text">Scroll</span>
+        <i class="ph ph-arrow-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         ABOUT SECTION
+    ============================================================ -->
+    <section class="about section" id="about" aria-label="About Me">
+      <div class="container">
+        <div class="section-label" data-animate="fade-up">
+          <span class="section-label__line" aria-hidden="true"></span>
+          About Me
+        </div>
+        <h2 class="section-title" data-animate="fade-up">
+          Building the Cloud,<br /><em>One Stack at a Time</em>
+        </h2>
+
+        <div class="about__grid">
+          <!-- Left: narrative -->
+          <div class="about__text" data-animate="fade-up">
+            <p>
+              I'm <strong>Bhekumuzi Sodinga</strong>, an AWS Cloud &amp; Data Professional 
+              based in South Africa. My journey into tech began through the 
+              <strong>CapaCiti / Younglings Africa ICT Learnership</strong>, where I built a 
+              solid foundation in cloud infrastructure, networking, and data engineering.
+            </p>
+            <p>
+              At <strong>Vaxowave</strong>, I work hands-on with AWS services — designing 
+              VPCs, deploying serverless architectures, securing workloads with IAM, 
+              and building data pipelines that turn raw datasets into actionable intelligence.
+            </p>
+            <p>
+              I believe great cloud engineering isn't just about keeping systems running — 
+              it's about building infrastructure that scales effortlessly, costs less than 
+              it should, and stays secure by default.
+            </p>
+
+            <!-- Core value pills -->
+            <div class="about__values">
+              <span class="value-pill"><i class="ph ph-shield-check"></i> Security-First</span>
+              <span class="value-pill"><i class="ph ph-scales"></i> Cost-Optimised</span>
+              <span class="value-pill"><i class="ph ph-arrows-out"></i> Scalable</span>
+              <span class="value-pill"><i class="ph ph-eye"></i> Observable</span>
+            </div>
+          </div>
+
+          <!-- Right: info cards -->
+          <div class="about__cards" data-animate="fade-left">
+            <div class="about__card">
+              <i class="ph ph-map-pin about__card-icon" aria-hidden="true"></i>
+              <div>
+                <strong>Location</strong>
+                <span>South Africa</span>
+              </div>
+            </div>
+            <div class="about__card">
+              <i class="ph ph-briefcase about__card-icon" aria-hidden="true"></i>
+              <div>
+                <strong>Current Role</strong>
+                <span>Cloud Engineer – Vaxowave</span>
+              </div>
+            </div>
+            <div class="about__card">
+              <i class="ph ph-graduation-cap about__card-icon" aria-hidden="true"></i>
+              <div>
+                <strong>Focus Area</strong>
+                <span>AWS &amp; Data Engineering</span>
+              </div>
+            </div>
+            <div class="about__card">
+              <i class="ph ph-envelope about__card-icon" aria-hidden="true"></i>
+              <div>
+                <strong>Open To</strong>
+                <span>Cloud / DevOps / Data Roles</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS SECTION
+    ============================================================ -->
+    <section class="skills section section--alt" id="skills" aria-label="Skills">
+      <div class="container">
+        <div class="section-label" data-animate="fade-up">
+          <span class="section-label__line" aria-hidden="true"></span>
+          Technical Skills
+        </div>
+        <h2 class="section-title" data-animate="fade-up">My Toolkit</h2>
+
+        <div class="skills__grid">
+
+          <!-- AWS & Cloud -->
+          <div class="skill-card" data-animate="fade-up" data-delay="0">
+            <div class="skill-card__header">
+              <div class="skill-card__icon-wrap skill-card__icon-wrap--aws">
+                <i class="ph ph-cloud" aria-hidden="true"></i>
+              </div>
+              <h3 class="skill-card__title">AWS &amp; Cloud</h3>
+            </div>
+            <ul class="skill-card__list">
+              <li><span class="skill-tag">EC2</span></li>
+              <li><span class="skill-tag">S3</span></li>
+              <li><span class="skill-tag">Lambda</span></li>
+              <li><span class="skill-tag">API Gateway</span></li>
+              <li><span class="skill-tag">CloudFront</span></li>
+              <li><span class="skill-tag">VPC</span></li>
+              <li><span class="skill-tag">IAM</span></li>
+              <li><span class="skill-tag">RDS</span></li>
+              <li><span class="skill-tag">DynamoDB</span></li>
+              <li><span class="skill-tag">CloudWatch</span></li>
+              <li><span class="skill-tag">Route 53</span></li>
+            </ul>
+          </div>
+
+          <!-- Programming -->
+          <div class="skill-card" data-animate="fade-up" data-delay="100">
+            <div class="skill-card__header">
+              <div class="skill-card__icon-wrap skill-card__icon-wrap--code">
+                <i class="ph ph-code" aria-hidden="true"></i>
+              </div>
+              <h3 class="skill-card__title">Programming</h3>
+            </div>
+            <ul class="skill-card__list">
+              <li><span class="skill-tag">Python</span></li>
+              <li><span class="skill-tag">SQL</span></li>
+              <li><span class="skill-tag">Bash / Shell</span></li>
+              <li><span class="skill-tag">HTML &amp; CSS</span></li>
+              <li><span class="skill-tag">JavaScript</span></li>
+              <li><span class="skill-tag">YAML</span></li>
+              <li><span class="skill-tag">JSON</span></li>
+            </ul>
+          </div>
+
+          <!-- Data & Analytics -->
+          <div class="skill-card" data-animate="fade-up" data-delay="200">
+            <div class="skill-card__header">
+              <div class="skill-card__icon-wrap skill-card__icon-wrap--data">
+                <i class="ph ph-chart-bar" aria-hidden="true"></i>
+              </div>
+              <h3 class="skill-card__title">Data &amp; Analytics</h3>
+            </div>
+            <ul class="skill-card__list">
+              <li><span class="skill-tag">AWS Glue</span></li>
+              <li><span class="skill-tag">Amazon Athena</span></li>
+              <li><span class="skill-tag">QuickSight</span></li>
+              <li><span class="skill-tag">Power BI</span></li>
+              <li><span class="skill-tag">Pandas</span></li>
+              <li><span class="skill-tag">NumPy</span></li>
+              <li><span class="skill-tag">ETL Pipelines</span></li>
+              <li><span class="skill-tag">Data Visualisation</span></li>
+            </ul>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-card" data-animate="fade-up" data-delay="300">
+            <div class="skill-card__header">
+              <div class="skill-card__icon-wrap skill-card__icon-wrap--tools">
+                <i class="ph ph-wrench" aria-hidden="true"></i>
+              </div>
+              <h3 class="skill-card__title">Tools &amp; DevOps</h3>
+            </div>
+            <ul class="skill-card__list">
+              <li><span class="skill-tag">Git &amp; GitHub</span></li>
+              <li><span class="skill-tag">AWS CLI</span></li>
+              <li><span class="skill-tag">VS Code</span></li>
+              <li><span class="skill-tag">Terraform (basics)</span></li>
+              <li><span class="skill-tag">Docker (basics)</span></li>
+              <li><span class="skill-tag">Jupyter Notebook</span></li>
+              <li><span class="skill-tag">Linux / Ubuntu</span></li>
+              <li><span class="skill-tag">Postman</span></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE SECTION
+    ============================================================ -->
+    <section class="experience section" id="experience" aria-label="Work Experience">
+      <div class="container">
+        <div class="section-label" data-animate="fade-up">
+          <span class="section-label__line" aria-hidden="true"></span>
+          Work Experience
+        </div>
+        <h2 class="section-title" data-animate="fade-up">Career Journey</h2>
+
+        <div class="timeline">
+
+          <!-- Experience 1: Vaxowave -->
+          <div class="timeline__item" data-animate="fade-up">
+            <div class="timeline__marker" aria-hidden="true">
+              <div class="timeline__dot"></div>
+              <div class="timeline__line"></div>
+            </div>
+            <div class="timeline__card">
+              <div class="timeline__card-header">
+                <div>
+                  <h3 class="timeline__role">Cloud Engineer</h3>
+                  <p class="timeline__company">
+                    <i class="ph ph-buildings" aria-hidden="true"></i>
+                    Vaxowave
+                  </p>
+                </div>
+                <div class="timeline__meta">
+                  <span class="timeline__date">
+                    <i class="ph ph-calendar" aria-hidden="true"></i>
+                    2021 – 2024
+                  </span>
+                  <span class="timeline__badge timeline__badge--current">Current</span>
+                </div>
+              </div>
+              <ul class="timeline__bullets">
+                <li>Designed and deployed custom VPC architectures with public/private subnet segmentation, Security Groups, and Network ACLs to ensure secure, scalable cloud networking.</li>
+                <li>Deployed and managed EC2 instances, configuring IAM Instance Profiles, Systems Manager access, and CloudWatch Agent for full observability without SSH key exposure.</li>
+                <li>Built and maintained serverless REST APIs using AWS Lambda and API Gateway, integrating DynamoDB as a NoSQL backend for scalable, cost-efficient data storage.</li>
+                <li>Hosted static web applications on S3 with CloudFront CDN, ACM SSL/TLS certificates, and Route 53 DNS — delivering fast, secure, globally distributed sites.</li>
+                <li>Created CloudWatch dashboards and alarms with SNS notifications for proactive infrastructure monitoring and incident detection.</li>
+                <li>Collaborated on data pipeline implementations using S3, Glue ETL, and Athena to enable serverless data analytics and reporting.</li>
+              </ul>
+              <div class="timeline__tags">
+                <span class="skill-tag skill-tag--sm">EC2</span>
+                <span class="skill-tag skill-tag--sm">Lambda</span>
+                <span class="skill-tag skill-tag--sm">VPC</span>
+                <span class="skill-tag skill-tag--sm">CloudWatch</span>
+                <span class="skill-tag skill-tag--sm">S3</span>
+                <span class="skill-tag skill-tag--sm">API Gateway</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience 2: CapaCiti / Younglings Africa -->
+          <div class="timeline__item" data-animate="fade-up">
+            <div class="timeline__marker" aria-hidden="true">
+              <div class="timeline__dot timeline__dot--secondary"></div>
+            </div>
+            <div class="timeline__card">
+              <div class="timeline__card-header">
+                <div>
+                  <h3 class="timeline__role">ICT Learnership &amp; Cloud Internship</h3>
+                  <p class="timeline__company">
+                    <i class="ph ph-buildings" aria-hidden="true"></i>
+                    CapaCiti / Younglings Africa
+                  </p>
+                </div>
+                <div class="timeline__meta">
+                  <span class="timeline__date">
+                    <i class="ph ph-calendar" aria-hidden="true"></i>
+                    2019 – 2021
+                  </span>
+                  <span class="timeline__badge">Completed</span>
+                </div>
+              </div>
+              <ul class="timeline__bullets">
+                <li>Completed an intensive ICT learnership covering cloud fundamentals, networking principles, Linux administration, and AWS core services.</li>
+                <li>Gained hands-on experience with AWS Console, CLI, and SDKs — provisioning EC2 instances, configuring S3 buckets, and managing IAM users and policies.</li>
+                <li>Learned Python scripting for cloud automation, including boto3 for programmatic interaction with AWS services.</li>
+                <li>Participated in data analytics modules covering SQL, data cleaning, and visualisation — applying skills to real-world datasets.</li>
+                <li>Developed strong foundations in networking (TCP/IP, DNS, VPNs) and cybersecurity awareness essential for cloud infrastructure roles.</li>
+              </ul>
+              <div class="timeline__tags">
+                <span class="skill-tag skill-tag--sm">AWS Fundamentals</span>
+                <span class="skill-tag skill-tag--sm">Python</span>
+                <span class="skill-tag skill-tag--sm">Linux</span>
+                <span class="skill-tag skill-tag--sm">Networking</span>
+                <span class="skill-tag skill-tag--sm">SQL</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS SECTION
+    ============================================================ -->
+    <section class="projects section section--alt" id="projects" aria-label="Projects">
+      <div class="container">
+        <div class="section-label" data-animate="fade-up">
+          <span class="section-label__line" aria-hidden="true"></span>
+          Portfolio Projects
+        </div>
+        <h2 class="section-title" data-animate="fade-up">
+          What I've Built
+        </h2>
+
+        <div class="projects__grid">
+
+          <!-- Project 1 -->
+          <article class="project-card" data-animate="fade-up" data-delay="0" aria-label="Water Access Data Analysis project">
+            <div class="project-card__image-wrap">
+              <div class="project-card__image project-card__image--water" aria-hidden="true">
+                <i class="ph ph-drop-half"></i>
+              </div>
+              <div class="project-card__overlay" aria-hidden="true">
+                <div class="project-card__tech-stack">
+                  <span>Python</span>
+                  <span>Pandas</span>
+                  <span>SQL</span>
+                  <span>Power BI</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tag">Data Analytics</div>
+              <h3 class="project-card__title">Water Access Data Analysis</h3>
+              <p class="project-card__subtitle">Maji Ndogo Community</p>
+              <p class="project-card__desc">
+                Analysed real-world water access data for the Maji Ndogo community 
+                to identify gaps in water infrastructure, track distribution patterns, 
+                and provide data-driven recommendations for resource allocation. 
+                Built interactive dashboards to communicate findings to stakeholders.
+              </p>
+              <ul class="project-card__highlights">
+                <li><i class="ph ph-check-circle" aria-hidden="true"></i> Cleaned and processed multi-source datasets using Python and Pandas</li>
+                <li><i class="ph ph-check-circle" aria-hidden="true"></i> Wrote complex SQL queries for aggregation and trend analysis</li>
+                <li><i class="ph ph-check-circle" aria-hidden="true"></i> Built Power BI dashboards with geographic visualisations</li>
+                <li><i class="ph ph-check-circle" aria-hidden="true"></i> Identified 3 high-priority water access gaps with supporting evidence</li>
+              </ul>
+              <div class="project-card__footer">
+                <a href="#" class="btn btn--sm btn--ghost" aria-label="View Water Analysis project on GitHub">
+                  <i class="ph ph-github-logo" aria-hidden="true"></i> GitHub
+                </a>
+                <a href="#" class="btn btn--sm btn--outline" aria-label="View Water Analysis project demo">
+                  <i class="ph ph-arrow-square-out" aria-hidden="true"></i> View Project
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-animate="fade-up" data-delay="150" aria-label="Financial Tracking Dashboard project">
+            <div class="project-card__image-wrap">
+              <div class="project-card__image project-card__image--finance" aria-hidden="true">
+                <i class="ph ph-chart-line-up"></i>
+              </div>
+              <div class="project-card__overlay" aria-hidden="true">
+                <div class="project-card__tech-stack">
+                  <span>Power BI</span>
+                  <span>SQL</span>
+                  <span>Excel</span>
+                  <span>DAX</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tag">Business Intelligence</div>
+              <h3 class="project-card__title">Financial Tracking &amp; Budget Analysis</h3>
+              <p class="project-card__subtitle">Interactive BI Dashboard</p>
+              <p class="project-card__desc">
+                Designed an end-to-end financial tracking and budget analysis dashboard 
+                enabling business stakeholders to monitor income vs expenditure, 
+                track budget variances in real time, and forecast upcoming financial 
+                trends — replacing manual spreadsheet reporting with automated BI insights.
+              </p>
+              <ul class="project-card__highlights">
+                <li><i class="ph ph-check-circle" aria-hidden="true"></i> Modelled relational financial data with SQL and DAX measures</li>
+                <li><i class="ph ph-check-circle" aria-hidden="true"></i> Built 6-page Power BI report with drill-through and slicers</li>
+                <li><i class="ph ph-check-circle" aria-hidden="true"></i> Automated data refresh from Excel source via Power Query</li>
+                <li><i class="ph ph-check-circle" aria-hidden="true"></i> Reduced reporting time from 4 hours to under 10 minutes</li>
+              </ul>
+              <div class="project-card__footer">
+                <a href="#" class="btn btn--sm btn--ghost" aria-label="View Financial Dashboard project on GitHub">
+                  <i class="ph ph-github-logo" aria-hidden="true"></i> GitHub
+                </a>
+                <a href="#" class="btn btn--sm btn--outline" aria-label="View Financial Dashboard project demo">
+                  <i class="ph ph-arrow-square-out" aria-hidden="true"></i> View Project
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- AWS Portfolio note -->
+        <div class="projects__aws-note" data-animate="fade-up">
+          <i class="ph ph-cloud" aria-hidden="true"></i>
+          <p>
+            <strong>This website itself is an AWS project.</strong>
+            Hosted on S3 with CloudFront CDN, ACM SSL/TLS, and Route 53 DNS — 
+            demonstrating static site hosting, CDN configuration, and cloud security best practices.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EDUCATION & CERTIFICATIONS SECTION
+    ============================================================ -->
+    <section class="education section" id="education" aria-label="Education and Certifications">
+      <div class="container">
+        <div class="section-label" data-animate="fade-up">
+          <span class="section-label__line" aria-hidden="true"></span>
+          Education &amp; Certifications
+        </div>
+        <h2 class="section-title" data-animate="fade-up">Credentials</h2>
+
+        <div class="edu__grid">
+
+          <!-- Education column -->
+          <div data-animate="fade-up">
+            <h3 class="edu__col-title">
+              <i class="ph ph-graduation-cap" aria-hidden="true"></i> Education
+            </h3>
+
+            <div class="edu__card">
+              <div class="edu__card-icon edu__card-icon--edu" aria-hidden="true">
+                <i class="ph ph-graduation-cap"></i>
+              </div>
+              <div>
+                <h4 class="edu__card-title">National Diploma in Biotechnology</h4>
+                <p class="edu__card-inst">Cape Peninsula University of Technology</p>
+                <p class="edu__card-date">2011 – 2017</p>
+                <p class="edu__card-desc">
+                  I studied Biotechnology at Cape Peninsula University of Technology (CPUT), 
+                  where I completed modules in Microbiology, Analytical Chemistry, 
+                  Biochemistry, and related life science disciplines
+                </p>
+              </div>
+            </div>
+
+            <div class="edu__card">
+              <div class="edu__card-icon edu__card-icon--edu" aria-hidden="true">
+                <i class="ph ph-graduation-cap"></i>
+              </div>
+              <div>
+                <h4 class="edu__card-title">ICT Learnership – Cloud &amp; Networking</h4>
+                <p class="edu__card-inst">CapaCiti / Younglings Africa</p>
+                <p class="edu__card-date">2019 – 2021</p>
+                <p class="edu__card-desc">
+                  Completed accredited ICT learnership covering cloud computing fundamentals, 
+                  AWS services, networking (TCP/IP, DNS, VPN), Linux administration, 
+                  and Python programming.
+                </p>
+              </div>
+
+          </div>
+
+
+          <!-- Certifications column -->
+          <div data-animate="fade-left">
+            <h3 class="edu__col-title">
+              <i class="ph ph-certificate" aria-hidden="true"></i> Certifications
+            </h3>
+
+            <div class="cert-card">
+              <div class="cert-card__logo cert-card__logo--aws" aria-hidden="true">
+                <i class="ph ph-cloud"></i>
+              </div>
+              <div class="cert-card__body">
+                <h4 class="cert-card__title">AWS Cloud Practitioner</h4>
+                <p class="cert-card__issuer">Amazon Web Services</p>
+                <span class="cert-card__status cert-card__status--progress">In Progress</span>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-card__logo cert-card__logo--aws" aria-hidden="true">
+                <i class="ph ph-cloud"></i>
+              </div>
+              <div class="cert-card__body">
+                <h4 class="cert-card__title">AWS Solutions Architect – Associate</h4>
+                <p class="cert-card__issuer">Amazon Web Services</p>
+                <span class="cert-card__status cert-card__status--planned">Planned</span>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-card__logo cert-card__logo--data" aria-hidden="true">
+                <i class="ph ph-chart-bar"></i>
+              </div>
+              <div class="cert-card__body">
+                <h4 class="cert-card__title">Data Analytics Fundamentals</h4>
+                <p class="cert-card__issuer">CapaCiti / ALX</p>
+                <span class="cert-card__status cert-card__status--earned">Earned</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT SECTION
+    ============================================================ -->
+    <section class="contact section section--dark" id="contact" aria-label="Contact">
+      <div class="contact__bg-grid" aria-hidden="true"></div>
+      <div class="container contact__inner">
+
+        <div class="section-label section-label--light" data-animate="fade-up">
+          <span class="section-label__line section-label__line--light" aria-hidden="true"></span>
+          Get In Touch
+        </div>
+        <h2 class="section-title section-title--light" data-animate="fade-up">
+          Let's Build Something<br /><em>Together</em>
+        </h2>
+        <p class="contact__subtitle" data-animate="fade-up">
+          Open to Cloud Engineer, and Data Engineer roles. 
+          Feel free to reach out via any channel below.
+        </p>
+
+        <div class="contact__cards" data-animate="fade-up">
+
+          <a href="mailto:bhekumuzisodinga@email.com" class="contact-card" aria-label="Send an email to Bhekumuzi Sodinga">
+            <div class="contact-card__icon">
+              <i class="ph ph-envelope" aria-hidden="true"></i>
+            </div>
+            <div class="contact-card__body">
+              <span class="contact-card__label">Email</span>
+              <span class="contact-card__value">bhekumuzisodinga@email.com</span>
+            </div>
+            <i class="ph ph-arrow-right contact-card__arrow" aria-hidden="true"></i>
+          </a>
+
+          <a href="tel:+27000000000" class="contact-card" aria-label="Call Bhekumuzi Sodinga">
+            <div class="contact-card__icon">
+              <i class="ph ph-phone" aria-hidden="true"></i>
+            </div>
+            <div class="contact-card__body">
+              <span class="contact-card__label">Phone</span>
+              <span class="contact-card__value">+27 63 193 3086</span>
+            </div>
+            <i class="ph ph-arrow-right contact-card__arrow" aria-hidden="true"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/bhekumuzi-sodingaa-b6473b120/" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Connect with Bhekumuzi Sodinga on LinkedIn">
+            <div class="contact-card__icon">
+              <i class="ph ph-linkedin-logo" aria-hidden="true"></i>
+            </div>
+            <div class="contact-card__body">
+              <span class="contact-card__label">LinkedIn</span>
+              <span class="contact-card__value">linkedin.com/in/bhekumuzi-sodinga</span>
+            </div>
+            <i class="ph ph-arrow-right contact-card__arrow" aria-hidden="true"></i>
+          </a>
+
+          <a href="https://github.com/bheki1993" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="View Bhekumuzi Sodinga's GitHub profile">
+            <div class="contact-card__icon">
+              <i class="ph ph-github-logo" aria-hidden="true"></i>
+            </div>
+            <div class="contact-card__body">
+              <span class="contact-card__label">GitHub</span>
+              <span class="contact-card__value">github.com/bhekumuzi-sodinga</span>
+            </div>
+            <i class="ph ph-arrow-right contact-card__arrow" aria-hidden="true"></i>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">BS<span class="footer__logo-dot">.</span></span>
+        <p class="footer__tagline">AWS Cloud &amp; Data Professional</p>
+      </div>
+      <div class="footer__links">
+        <a href="#about" class="footer__link">About</a>
+        <a href="#skills" class="footer__link">Skills</a>
+        <a href="#projects" class="footer__link">Projects</a>
+        <a href="#contact" class="footer__link">Contact</a>
+      </div>
+      <div class="footer__social">
+        <a href="https://linkedin.com/in/bhekumuzi-sodinga" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">
+          <i class="ph ph-linkedin-logo" aria-hidden="true"></i>
+        </a>
+        <a href="https://github.com/bhekumuzi-sodinga" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="GitHub">
+          <i class="ph ph-github-logo" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:bhekumuzi.sodinga@email.com" class="footer__social-link" aria-label="Email">
+          <i class="ph ph-envelope" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>
+        &copy; <span id="year"></span> Bhekumuzi Sodinga. Hosted on
+        <span class="footer__aws"><i class="ph ph-cloud" aria-hidden="true"></i> AWS S3 + CloudFront</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="ph ph-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
